@@ -1,0 +1,113 @@
+{
+  "selected_model": "Logistic regression",
+  "threshold": 0.1189354076945961,
+  "validation": {
+    "Prevalence baseline": {
+      "threshold": 0.11882716049382716,
+      "average_precision": 0.12129629629629629,
+      "roc_auc": 0.5,
+      "precision": 0.12129629629629629,
+      "recall": 1.0,
+      "f1": 0.21635012386457472,
+      "f2": 0.408354114713217,
+      "balanced_accuracy": 0.5,
+      "brier_score": 0.10658960143270842,
+      "confusion_matrix": [
+        [
+          0,
+          1898
+        ],
+        [
+          0,
+          262
+        ]
+      ],
+      "flagged_fraction": 1.0
+    },
+    "Logistic regression": {
+      "threshold": 0.1189354076945961,
+      "average_precision": 0.6013930457396925,
+      "roc_auc": 0.8948048970792879,
+      "precision": 0.36084142394822005,
+      "recall": 0.851145038167939,
+      "f1": 0.5068181818181818,
+      "f2": 0.6692677070828331,
+      "balanced_accuracy": 0.821515617081862,
+      "brier_score": 0.07124417715840847,
+      "confusion_matrix": [
+        [
+          1503,
+          395
+        ],
+        [
+          39,
+          223
+        ]
+      ],
+      "flagged_fraction": 0.2861111111111111
+    },
+    "Random forest": {
+      "threshold": 0.12415409358854475,
+      "average_precision": 0.5673864379066841,
+      "roc_auc": 0.8891460677772505,
+      "precision": 0.36288998357963875,
+      "recall": 0.8435114503816794,
+      "f1": 0.5074626865671642,
+      "f2": 0.6668678334339168,
+      "balanced_accuracy": 0.8195428695533266,
+      "brier_score": 0.07367588984647237,
+      "confusion_matrix": [
+        [
+          1510,
+          388
+        ],
+        [
+          41,
+          221
+        ]
+      ],
+      "flagged_fraction": 0.28194444444444444
+    }
+  },
+  "test": {
+    "average_precision": 0.5807980116145359,
+    "roc_auc": 0.8912675265014749,
+    "precision": 0.34812286689419797,
+    "recall": 0.8031496062992126,
+    "f1": 0.4857142857142857,
+    "f2": 0.6367041198501873,
+    "balanced_accuracy": 0.801364939560939,
+    "brier_score": 0.0703195447391323,
+    "confusion_matrix": [
+      [
+        1524,
+        382
+      ],
+      [
+        50,
+        204
+      ]
+    ],
+    "flagged_fraction": 0.2712962962962963
+  },
+  "splits": {
+    "train": {
+      "rows": 6480,
+      "machines": 54,
+      "failures": 770,
+      "prevalence": 0.11882716049382716
+    },
+    "validation": {
+      "rows": 2160,
+      "machines": 18,
+      "failures": 262,
+      "prevalence": 0.12129629629629629
+    },
+    "test": {
+      "rows": 2160,
+      "machines": 18,
+      "failures": 254,
+      "prevalence": 0.1175925925925926
+    }
+  }
+}

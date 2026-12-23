@@ -1,0 +1,21 @@
+{
+  "rows": 10800,
+  "columns": 11,
+  "machines": 90,
+  "duplicates": 0,
+  "missing": {
+    "machine_id": 0,
+    "snapshot_date": 0,
+    "machine_type": 0,
+    "temperature_c": 0,
+    "vibration_mm_s": 0,
+    "speed_rpm": 0,
+    "torque_nm": 0,
+    "tool_wear_min": 0,
+    "hours_since_service": 0,
+    "load_pct": 0,
+    "failure_next_24h": 0
+  },
+  "failure_count": 1286,
+  "failure_rate": 0.11907407407407407
+}
